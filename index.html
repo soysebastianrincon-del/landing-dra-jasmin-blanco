@@ -179,6 +179,25 @@ section{position:relative}
 .callout b{display:block;font-size:15.5px}
 .callout span{font-size:14.5px;color:var(--muted)}
 
+
+/* Galería */
+.gal-head{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:end;margin-bottom:52px}
+.gal-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;grid-template-rows:auto auto auto;gap:16px}
+.gal-grid figure{position:relative;border-radius:var(--r);overflow:hidden;background:var(--ink-2)}
+.gal-grid img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
+.gal-grid figure:hover img{transform:scale(1.04)}
+.gal-grid figcaption{position:absolute;left:0;right:0;bottom:0;padding:40px 16px 14px;background:linear-gradient(to top,rgba(12,10,8,.85),transparent);font-size:13px;color:var(--ivory-2)}
+.g-a{grid-row:1/3;min-height:560px}
+.g-b{grid-row:1/3;grid-column:2}
+.g-c,.g-d{aspect-ratio:3/4}
+.g-c{grid-column:3;grid-row:1}
+.g-d{grid-column:3;grid-row:2}
+.g-e{grid-column:1/3;aspect-ratio:3.2/1}
+.g-f{grid-column:3;aspect-ratio:auto}
+@media (max-width:1060px){.gal-head{grid-template-columns:1fr;gap:20px}.gal-grid{grid-template-columns:1fr 1fr}.g-a{grid-column:1/-1;grid-row:auto;min-height:0;aspect-ratio:4/4.6}.g-b{grid-column:1;grid-row:auto;aspect-ratio:3/4}.g-c{grid-column:auto;grid-row:auto}.g-d{grid-column:1/-1;grid-row:auto;aspect-ratio:16/10}.g-d img{object-position:50% 40%}.g-e,.g-f{grid-column:1/-1;aspect-ratio:3/1}}
+@media (max-width:680px){.gal-grid{gap:10px}.gal-grid figcaption{font-size:12px;padding:30px 12px 10px}}
+@media (hover:none){.gal-grid figure:hover img{transform:none}}
+
 /* Proceso */
 .process{background:var(--ivory-2)}
 .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:56px;counter-reset:s}
@@ -435,7 +454,7 @@ footer{background:#0c0a08;color:var(--muted-d);padding:60px 0 120px;font-size:14
         <div class="sign">Dra. Jasmin Blanco<small>Médica · Tricóloga · Implante capilar</small></div>
       </div>
       <div class="chip chip-1"><span class="ic"><svg><use href="#i-tv"/></svg></span><div><b>Vista en Citytv</b><span>Arriba Bogotá</span></div></div>
-      <div class="chip chip-2"><span class="ic"><svg><use href="#i-cap"/></svg></span><div><b>2 másteres en España</b><span>Medicina estética</span></div></div>
+      <div class="chip chip-2"><span class="ic"><svg><use href="#i-cap"/></svg></span><div><b>Formada en España y Brasil</b><span>Másteres y técnicas de implante</span></div></div>
     </div>
   </div>
 </section>
@@ -528,7 +547,7 @@ footer{background:#0c0a08;color:var(--muted-d);padding:60px 0 120px;font-size:14
 
     <div class="panel" id="p-cej" role="tabpanel" aria-labelledby="t-cej" hidden>
       <div class="panel-media">
-        <img src="assets/cejas-precision.jpg" alt="Implante de cejas: la doctora coloca folículos uno a uno con pinza de precisión" loading="lazy" width="720" height="1000">
+        <video src="assets/loop-cejas.mp4" poster="assets/loop-cejas-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="La doctora implanta folículos en la ceja, uno a uno, con pinza de precisión"></video>
         <span class="tag">Implantación pelo a pelo</span>
       </div>
       <div>
@@ -609,6 +628,27 @@ footer{background:#0c0a08;color:var(--muted-d);padding:60px 0 120px;font-size:14
   </div>
 </section>
 
+<!-- GALERÍA -->
+<section class="sec dark gallery" id="galeria">
+  <div class="wrap">
+    <div class="gal-head">
+      <div class="rv">
+        <span class="eyebrow">Trabajo real</span>
+        <h2 style="margin-top:18px">Hecho a mano, <em class="gold-text">folículo a folículo</em>.</h2>
+      </div>
+      <p class="lead rv">Fotos reales del consultorio y de pacientes de la doctora. Por respeto a su privacidad, nunca mostramos sus rostros.</p>
+    </div>
+    <div class="gal-grid">
+      <figure class="g-a rv"><img src="assets/procedimiento-doctora.jpg" alt="La Dra. Jasmin Blanco y su auxiliar realizan un implante con lupas de aumento" loading="lazy" width="1046" height="1218"><figcaption>La doctora, en procedimiento con su equipo</figcaption></figure>
+      <figure class="g-b rv"><img src="assets/ceja-femenina-dia0.jpg" alt="Ceja femenina con los folículos recién implantados siguiendo la dirección natural del vello" loading="lazy" width="978" height="1300"><figcaption>Ceja femenina · día del implante</figcaption></figure>
+      <figure class="g-c rv"><img src="assets/ceja-masculina-dia0.jpg" alt="Ceja masculina recién implantada, con densidad uniforme" loading="lazy" width="660" height="1080"><figcaption>Ceja masculina · día del implante</figcaption></figure>
+      <figure class="g-d rv"><img src="assets/ceja-arco-dia0.jpg" alt="Ceja con arco definido recién implantada" loading="lazy" width="580" height="950"><figcaption>Diseño de arco · día del implante</figcaption></figure>
+      <figure class="g-e rv"><img src="assets/ceja-detalle-1.jpg" alt="Detalle de ceja con vellos implantados creciendo sobre el diseño" loading="lazy" width="1400" height="440"><figcaption>Detalle de ceja · paciente real</figcaption></figure>
+      <figure class="g-f rv"><img src="assets/ceja-detalle-2.jpg" alt="Detalle de ceja con vellos implantados en la cola" loading="lazy" width="1400" height="455"><figcaption>Detalle de ceja · paciente real</figcaption></figure>
+    </div>
+  </div>
+</section>
+
 <!-- PROCESO -->
 <section class="sec process" id="proceso">
   <div class="wrap">
@@ -656,14 +696,14 @@ footer{background:#0c0a08;color:var(--muted-d);padding:60px 0 120px;font-size:14
       <div class="vcard tall rv" data-video>
         <video src="assets/video-doctora.mp4" poster="assets/video-doctora-poster.jpg" preload="none" playsinline></video>
         <span class="play" aria-hidden="true"><svg><use href="#i-play"/></svg></span>
-        <div class="vmeta"><b>Diagnóstico primero</b><span>La doctora explica su método</span></div>
-        <button class="sr" style="position:absolute;inset:0;z-index:4;opacity:0" aria-label="Reproducir video de la doctora explicando su método"></button>
+        <div class="vmeta"><b>Tus cejas, no unas de molde</b><span>La doctora explica cómo diseña</span></div>
+        <button class="sr" style="position:absolute;inset:0;z-index:4;opacity:0" aria-label="Reproducir video de la doctora explicando cómo diseña las cejas"></button>
       </div>
       <div class="vcard tall rv" data-video>
         <video src="assets/video-cejas.mp4" poster="assets/video-cejas-poster.jpg" preload="none" playsinline></video>
         <span class="play" aria-hidden="true"><svg><use href="#i-play"/></svg></span>
-        <div class="vmeta"><b>Implante de cejas</b><span>Del diseño al resultado</span></div>
-        <button class="sr" style="position:absolute;inset:0;z-index:4;opacity:0" aria-label="Reproducir video de implante de cejas"></button>
+        <div class="vmeta"><b>Así se hace</b><span>Cejas y capilar, folículo a folículo</span></div>
+        <button class="sr" style="position:absolute;inset:0;z-index:4;opacity:0" aria-label="Reproducir video del procedimiento de implante"></button>
       </div>
     </div>
   </div>
@@ -679,13 +719,13 @@ footer{background:#0c0a08;color:var(--muted-d);padding:60px 0 120px;font-size:14
     <div class="rv">
       <span class="eyebrow">Quién te atiende</span>
       <h2>Dra. Jasmin Blanco. <em>Medicina antes que estética.</em></h2>
-      <p class="lead">Médica, especialista en tricología y patología capilar, con dos másteres en medicina estética en España. Combina terapias regenerativas de última generación con medicina antienvejecimiento para que tu resultado se mantenga en el tiempo.</p>
+      <p class="lead">Médica, especialista en tricología y patología capilar, con dos másteres en medicina estética en España y entrenamiento personalizado en técnicas brasileñas de implante capilar. Combina terapias regenerativas de última generación con medicina antienvejecimiento para que tu resultado se mantenga en el tiempo.</p>
       <p class="quote">Su compromiso: una atención honesta y estar disponible para resolver tus dudas durante todo el proceso.</p>
       <div class="creds">
-        <div class="cred"><svg><use href="#i-cap"/></svg><div><b>+21 años</b><span>de práctica médica</span></div></div>
-        <div class="cred"><svg><use href="#i-micro"/></svg><div><b>Tricóloga</b><span>Diagnóstico con tricoscopia</span></div></div>
-        <div class="cred"><svg><use href="#i-shield"/></svg><div><b>Docente</b><span>en medicina estética</span></div></div>
-        <div class="cred"><svg><use href="#i-team"/></svg><div><b>Equipo propio</b><span>Enfermería, cosmetología y estética</span></div></div>
+        <div class="cred"><svg><use href="#i-cap"/></svg><div><b>2 másteres en España</b><span>Medicina estética</span></div></div>
+        <div class="cred"><svg><use href="#i-shield"/></svg><div><b>Técnicas brasileñas</b><span>Entrenamiento personalizado en implante capilar</span></div></div>
+        <div class="cred"><svg><use href="#i-micro"/></svg><div><b>Tricóloga · +21 años</b><span>Diagnóstico con tricoscopia</span></div></div>
+        <div class="cred"><svg><use href="#i-team"/></svg><div><b>Equipo propio</b><span>Enfermería, cosmetología y estética · docente</span></div></div>
       </div>
     </div>
   </div>
