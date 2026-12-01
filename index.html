@@ -153,8 +153,6 @@ section{position:relative}
 .panel-media{position:relative;border-radius:var(--r);overflow:hidden;aspect-ratio:4/5;background:var(--ink-3)}
 .panel-media img,.panel-media video{width:100%;height:100%;object-fit:cover}
 .panel-media .tag{position:absolute;left:16px;bottom:16px;background:rgba(12,10,8,.72);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-radius:999px;padding:8px 14px;font-size:12px;color:var(--ivory-2)}
-.beard-art{position:absolute;inset:0;display:grid;place-items:center;background:radial-gradient(70% 60% at 60% 40%,rgba(230,187,59,.18),transparent 70%),var(--ink-2)}
-.beard-art svg{width:72%;height:auto;opacity:.9}
 .panel h3{font-size:clamp(32px,3.6vw,46px);margin:14px 0 18px}
 .panel .lead{margin-bottom:28px}
 .ticks{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:14px 24px;margin-bottom:34px}
@@ -170,7 +168,7 @@ section{position:relative}
 .real{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,6vw,90px);align-items:center}
 .real-img{position:relative;border-radius:var(--r);overflow:hidden;box-shadow:0 40px 90px -40px rgba(20,17,14,.6)}
 .real-img{max-width:500px;justify-self:center;width:100%}
-.real-img img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 40%}
+.real-img img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 30%}
 .real-img figcaption{position:absolute;left:0;right:0;bottom:0;padding:22px;background:linear-gradient(to top,rgba(12,10,8,.85),transparent);color:var(--ivory);font-size:13px}
 .real h2{margin:18px 0 22px}
 .real p+p{margin-top:16px}
@@ -519,8 +517,8 @@ footer{background:#0c0a08;color:var(--muted-d);padding:60px 0 120px;font-size:14
 
     <div class="panel" id="p-cap" role="tabpanel" aria-labelledby="t-cap">
       <div class="panel-media">
-        <img src="assets/procedimiento-doctora.jpg" alt="La Dra. Jasmin Blanco y su auxiliar realizan un implante con lupas de aumento" loading="lazy" width="1046" height="1218" style="object-position:50% 25%">
-        <span class="tag">La doctora, en procedimiento con su equipo</span>
+        <img src="assets/implante-fue-dia-cero.jpg" alt="Cuero cabelludo de un paciente el día de su implante capilar FUE, con los injertos recién colocados en entradas y coronilla" loading="lazy" width="960" height="1280">
+        <span class="tag">Paciente real · día del implante capilar</span>
       </div>
       <div>
         <span class="eyebrow">Implante capilar</span>
@@ -567,21 +565,8 @@ footer{background:#0c0a08;color:var(--muted-d);padding:60px 0 120px;font-size:14
 
     <div class="panel" id="p-bar" role="tabpanel" aria-labelledby="t-bar" hidden>
       <div class="panel-media">
-        <!-- FOTO-01: reemplazar por foto real de implante de barba (antes/después) cuando la doctora la envíe -->
-        <div class="beard-art" aria-hidden="true">
-          <svg viewBox="0 0 200 220" fill="none" stroke="url(#gb)" stroke-width="1.2">
-            <defs><linearGradient id="gb" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e6bb3b"/><stop offset=".5" stop-color="#ffeeb3"/><stop offset="1" stop-color="#d6a92e"/></linearGradient></defs>
-            <path d="M40 60c0 70 20 120 60 135 40-15 60-65 60-135"/>
-            <path d="M58 118c12 14 26 20 42 20s30-6 42-20" />
-            <path d="M74 112c8-5 16-7 26-7s18 2 26 7"/>
-            <g stroke-width=".9" opacity=".8">
-              <path d="M52 92l-4 8M60 104l-3 9M68 132l-2 8M80 150l-1 9M92 160v9M108 160v9M120 150l1 9M132 132l2 8M140 104l3 9M148 92l4 8"/>
-              <path d="M64 146l-3 7M76 162l-1 8M100 172v9M124 162l1 8M136 146l3 7M88 176l-1 7M112 176l1 7"/>
-              <path d="M82 114l-1 5M92 112v5M108 112v5M118 114l1 5"/>
-            </g>
-          </svg>
-        </div>
-        <span class="tag">Bigote · mejillas · mentón · patillas</span>
+        <img src="assets/barba-referencia.jpg" alt="Primer plano de una barba densa y uniforme sobre fondo oscuro" loading="lazy" width="1000" height="1250" style="object-position:50% 30%">
+        <span class="tag">Imagen de referencia · bigote, mejillas, mentón y patillas</span>
       </div>
       <div>
         <span class="eyebrow">Implante de barba</span>
@@ -608,13 +593,13 @@ footer{background:#0c0a08;color:var(--muted-d);padding:60px 0 120px;font-size:14
 <section class="sec">
   <div class="wrap real">
     <figure class="real-img rv">
-      <img src="assets/implante-fue-dia-cero.jpg" alt="Vista superior de la cabeza de un paciente con los injertos recién implantados en las entradas y la coronilla" loading="lazy" width="960" height="1280">
-      <figcaption>Paciente real, el día del implante: cada punto claro es una unidad folicular colocada a mano.</figcaption>
+      <img src="assets/procedimiento-doctora.jpg" alt="La Dra. Jasmin Blanco y su auxiliar implantan una ceja con lupas de aumento" loading="lazy" width="1046" height="1218">
+      <figcaption>La doctora y su auxiliar en un implante de cejas: cada folículo se coloca a mano, con lupas de aumento.</figcaption>
     </figure>
     <div class="rv">
       <span class="eyebrow">Sin filtros</span>
       <h2>Precisión que <em>se puede contar</em>.</h2>
-      <p class="lead">Una coronilla puede requerir entre 1.000 y 2.000 unidades foliculares. Cada una se cuenta, se separa y se implanta respetando el ángulo y la densidad de tu propio cabello. Por eso el procedimiento toma horas, y por eso el resultado no se ve "implantado".</p>
+      <p class="lead">En cuero cabelludo, cejas o barba, cada unidad folicular se cuenta, se separa y se implanta a mano, respetando el ángulo y la densidad de tu propio vello. Solo una coronilla puede requerir entre 1.000 y 2.000. Por eso el procedimiento toma horas, y por eso el resultado no se ve "implantado".</p>
       <div class="callouts">
         <div class="callout"><span class="n">01</span><div><b>Folículos resistentes a la caída</b><span>Vienen de tu zona donante y conservan esa resistencia donde se implantan.</span></div></div>
         <div class="callout"><span class="n">02</span><div><b>Microincisiones de zafiro</b><span>Más precisas y menos traumáticas que el acero convencional, para una recuperación más ágil.</span></div></div>
