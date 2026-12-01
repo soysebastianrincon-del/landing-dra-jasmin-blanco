@@ -45,7 +45,7 @@
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 body{font-family:var(--sans);color:var(--text);background:var(--ivory);line-height:1.6;font-size:17px;-webkit-font-smoothing:antialiased;overflow-x:hidden}
-img,video{display:block;max-width:100%}
+img,video{display:block;max-width:100%;height:auto}
 a{color:inherit;text-decoration:none}
 button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
 :focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:6px}
@@ -169,7 +169,8 @@ section{position:relative}
 /* Caso real */
 .real{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,6vw,90px);align-items:center}
 .real-img{position:relative;border-radius:var(--r);overflow:hidden;box-shadow:0 40px 90px -40px rgba(20,17,14,.6)}
-.real-img img{width:100%;aspect-ratio:1/1;object-fit:cover}
+.real-img{max-width:500px;justify-self:center;width:100%}
+.real-img img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 40%}
 .real-img figcaption{position:absolute;left:0;right:0;bottom:0;padding:22px;background:linear-gradient(to top,rgba(12,10,8,.85),transparent);color:var(--ivory);font-size:13px}
 .real h2{margin:18px 0 22px}
 .real p+p{margin-top:16px}
@@ -181,21 +182,16 @@ section{position:relative}
 
 
 /* Galería */
-.gal-head{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:end;margin-bottom:52px}
-.gal-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;grid-template-rows:auto auto auto;gap:16px}
-.gal-grid figure{position:relative;border-radius:var(--r);overflow:hidden;background:var(--ink-2)}
+.gal-head{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:end;margin-bottom:44px}
+.gal-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.gal-grid figure{position:relative;border-radius:var(--r-sm);overflow:hidden;background:var(--ink-2);aspect-ratio:4/5}
 .gal-grid img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
 .gal-grid figure:hover img{transform:scale(1.04)}
-.gal-grid figcaption{position:absolute;left:0;right:0;bottom:0;padding:40px 16px 14px;background:linear-gradient(to top,rgba(12,10,8,.85),transparent);font-size:13px;color:var(--ivory-2)}
-.g-a{grid-row:1/3;min-height:560px}
-.g-b{grid-row:1/3;grid-column:2}
-.g-c,.g-d{aspect-ratio:3/4}
-.g-c{grid-column:3;grid-row:1}
-.g-d{grid-column:3;grid-row:2}
-.g-e{grid-column:1/3;aspect-ratio:3.2/1}
-.g-f{grid-column:3;aspect-ratio:auto}
-@media (max-width:1060px){.gal-head{grid-template-columns:1fr;gap:20px}.gal-grid{grid-template-columns:1fr 1fr}.g-a{grid-column:1/-1;grid-row:auto;min-height:0;aspect-ratio:4/4.6}.g-b{grid-column:1;grid-row:auto;aspect-ratio:3/4}.g-c{grid-column:auto;grid-row:auto}.g-d{grid-column:1/-1;grid-row:auto;aspect-ratio:16/10}.g-d img{object-position:50% 40%}.g-e,.g-f{grid-column:1/-1;aspect-ratio:3/1}}
-@media (max-width:680px){.gal-grid{gap:10px}.gal-grid figcaption{font-size:12px;padding:30px 12px 10px}}
+.gal-grid figcaption{position:absolute;left:0;right:0;bottom:0;padding:34px 14px 12px;background:linear-gradient(to top,rgba(12,10,8,.85),transparent);font-size:12.5px;color:var(--ivory-2)}
+.g-a img{object-position:50% 30%}
+.g-e,.g-f{grid-column:span 2;aspect-ratio:3/1!important}
+@media (max-width:860px){.gal-head{grid-template-columns:1fr;gap:18px}.gal-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.g-e,.g-f{grid-column:1/-1}}
+@media (max-width:680px){.gal-grid figcaption{font-size:11.5px;padding:26px 10px 9px}}
 @media (hover:none){.gal-grid figure:hover img{transform:none}}
 
 /* Proceso */
@@ -612,8 +608,8 @@ footer{background:#0c0a08;color:var(--muted-d);padding:60px 0 120px;font-size:14
 <section class="sec">
   <div class="wrap real">
     <figure class="real-img rv">
-      <img src="assets/implante-detalle.jpg" alt="Detalle de las unidades foliculares recién implantadas, cada una colocada a mano" loading="lazy" width="1240" height="820">
-      <figcaption>Detalle real, el mismo día del implante: cada punto es una unidad folicular colocada a mano.</figcaption>
+      <img src="assets/extraccion-fue.jpg" alt="Extracción FUE con micromotor: la doctora retira los folículos uno a uno de la zona donante" loading="lazy" width="1080" height="1110">
+      <figcaption>Extracción FUE real: cada folículo se retira uno a uno de tu zona donante, sin cicatriz lineal.</figcaption>
     </figure>
     <div class="rv">
       <span class="eyebrow">Sin filtros</span>
