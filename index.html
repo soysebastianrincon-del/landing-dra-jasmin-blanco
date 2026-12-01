@@ -183,14 +183,14 @@ section{position:relative}
 
 /* Galería */
 .gal-head{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:end;margin-bottom:44px}
-.gal-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.gal-grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:14px;max-width:1040px;margin:0 auto}
+.g-b,.g-c,.g-d{grid-column:span 2}
 .gal-grid figure{position:relative;border-radius:var(--r-sm);overflow:hidden;background:var(--ink-2);aspect-ratio:4/5}
 .gal-grid img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
 .gal-grid figure:hover img{transform:scale(1.04)}
 .gal-grid figcaption{position:absolute;left:0;right:0;bottom:0;padding:34px 14px 12px;background:linear-gradient(to top,rgba(12,10,8,.85),transparent);font-size:12.5px;color:var(--ivory-2)}
-.g-a img{object-position:50% 30%}
-.g-e,.g-f{grid-column:span 2;aspect-ratio:3/1!important}
-@media (max-width:860px){.gal-head{grid-template-columns:1fr;gap:18px}.gal-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.g-e,.g-f{grid-column:1/-1}}
+.g-e,.g-f{grid-column:span 3;aspect-ratio:2.6/1!important}
+@media (max-width:860px){.gal-head{grid-template-columns:1fr;gap:18px}.gal-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.g-b,.g-c{grid-column:span 1}.g-d,.g-e,.g-f{grid-column:1/-1}.g-d{aspect-ratio:16/10!important}}
 @media (max-width:680px){.gal-grid figcaption{font-size:11.5px;padding:26px 10px 9px}}
 @media (hover:none){.gal-grid figure:hover img{transform:none}}
 
@@ -519,8 +519,8 @@ footer{background:#0c0a08;color:var(--muted-d);padding:60px 0 120px;font-size:14
 
     <div class="panel" id="p-cap" role="tabpanel" aria-labelledby="t-cap">
       <div class="panel-media">
-        <img src="assets/implante-fue-dia-cero.jpg" alt="Cuero cabelludo de un paciente minutos después de un implante capilar FUE, con los injertos recién colocados" loading="lazy" width="960" height="1280">
-        <span class="tag">Paciente real · día del procedimiento</span>
+        <img src="assets/procedimiento-doctora.jpg" alt="La Dra. Jasmin Blanco y su auxiliar realizan un implante con lupas de aumento" loading="lazy" width="1046" height="1218" style="object-position:50% 25%">
+        <span class="tag">La doctora, en procedimiento con su equipo</span>
       </div>
       <div>
         <span class="eyebrow">Implante capilar</span>
@@ -608,8 +608,8 @@ footer{background:#0c0a08;color:var(--muted-d);padding:60px 0 120px;font-size:14
 <section class="sec">
   <div class="wrap real">
     <figure class="real-img rv">
-      <img src="assets/extraccion-fue.jpg" alt="Extracción FUE con micromotor: la doctora retira los folículos uno a uno de la zona donante" loading="lazy" width="1080" height="1110">
-      <figcaption>Extracción FUE real: cada folículo se retira uno a uno de tu zona donante, sin cicatriz lineal.</figcaption>
+      <img src="assets/implante-fue-dia-cero.jpg" alt="Vista superior de la cabeza de un paciente con los injertos recién implantados en las entradas y la coronilla" loading="lazy" width="960" height="1280">
+      <figcaption>Paciente real, el día del implante: cada punto claro es una unidad folicular colocada a mano.</figcaption>
     </figure>
     <div class="rv">
       <span class="eyebrow">Sin filtros</span>
@@ -632,10 +632,9 @@ footer{background:#0c0a08;color:var(--muted-d);padding:60px 0 120px;font-size:14
         <span class="eyebrow">Trabajo real</span>
         <h2 style="margin-top:18px">Hecho a mano, <em class="gold-text">folículo a folículo</em>.</h2>
       </div>
-      <p class="lead rv">Fotos reales del consultorio y de pacientes de la doctora. Por respeto a su privacidad, nunca mostramos sus rostros.</p>
+      <p class="lead rv">Fotos reales de pacientes de la doctora, el día de su implante de cejas. Por respeto a su privacidad, nunca mostramos sus rostros.</p>
     </div>
     <div class="gal-grid">
-      <figure class="g-a rv"><img src="assets/procedimiento-doctora.jpg" alt="La Dra. Jasmin Blanco y su auxiliar realizan un implante con lupas de aumento" loading="lazy" width="1046" height="1218"><figcaption>La doctora, en procedimiento con su equipo</figcaption></figure>
       <figure class="g-b rv"><img src="assets/ceja-femenina-dia0.jpg" alt="Ceja femenina con los folículos recién implantados siguiendo la dirección natural del vello" loading="lazy" width="978" height="1300"><figcaption>Ceja femenina · día del implante</figcaption></figure>
       <figure class="g-c rv"><img src="assets/ceja-masculina-dia0.jpg" alt="Ceja masculina recién implantada, con densidad uniforme" loading="lazy" width="660" height="1080"><figcaption>Ceja masculina · día del implante</figcaption></figure>
       <figure class="g-d rv"><img src="assets/ceja-arco-dia0.jpg" alt="Ceja con arco definido recién implantada" loading="lazy" width="580" height="950"><figcaption>Diseño de arco · día del implante</figcaption></figure>
