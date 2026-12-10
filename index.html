@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Implante capilar, de cejas y barba en Bogotá | Dra. Jasmin Blanco</title>
-<meta name="description" content="Implante capilar, de cejas y barba con técnica FUE y FUE Zafiro en Bogotá. Diseñado y dirigido por la Dra. Jasmin Blanco, médica tricóloga con más de 21 años de experiencia. Agenda tu valoración.">
+<meta name="description" content="Implante capilar para hombres y mujeres, de cejas y barba con técnicas FUE, Zafiro, Long Hair y No Shave en Bogotá. Diseñado y dirigido por la Dra. Jasmin Blanco, médica tricóloga con más de 21 años de experiencia. Agenda tu valoración.">
 <meta name="theme-color" content="#14110e">
 <link rel="canonical" href="https://drajasminblanco.com/">
 <meta property="og:type" content="website">
@@ -156,7 +156,7 @@ section{position:relative}
 .panel-media.ba{aspect-ratio:3/4}
 .ba img{position:absolute;inset:0;transition:opacity .5s var(--ease)}
 .ba img+img{opacity:0}.ba.show-after img:first-child{opacity:0}.ba.show-after img+img{opacity:1}
-.ba-toggle{position:absolute;left:14px;top:14px;z-index:2;display:flex;gap:4px;padding:4px;border-radius:999px;background:rgba(12,10,8,.72);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.ba-toggle{position:absolute;left:14px;top:14px;z-index:2;display:flex;gap:4px;padding:4px;border-radius:999px;background:var(--ink)}
 .ba-toggle button{min-height:38px;padding:0 16px;border-radius:999px;font-size:13px;font-weight:600;color:var(--ivory-2);transition:background .3s,color .3s}
 .ba-toggle button[aria-pressed="true"]{background:var(--grad-gold);color:#1a1308}
 .panel h3{font-size:clamp(32px,3.6vw,46px);margin:14px 0 18px}
@@ -338,6 +338,24 @@ footer{background:#0c0a08;color:var(--muted-d);padding:60px 0 120px;font-size:14
 .rv{opacity:0;transform:translateY(28px)}
 .no-js .rv,.reduced .rv{opacity:1;transform:none}
 
+
+/* Técnicas */
+.tech{margin-top:clamp(80px,10vw,130px);padding-top:clamp(60px,8vw,100px);border-top:1px solid rgba(239,231,218,.1)}
+.tech-head{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:end;margin-bottom:56px}
+.tech-head h2{max-width:14ch}
+.tech-row{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(30px,5vw,70px);align-items:center}
+.tech-row+.tech-row{margin-top:clamp(50px,7vw,90px)}
+.tech-row.flip{grid-template-columns:1.2fr .8fr}.tech-row.flip .tech-media{order:2}
+.tech-media{border-radius:var(--r);overflow:hidden;aspect-ratio:4/5;background:var(--ink-3)}
+.tech-media video{width:100%;height:100%;object-fit:cover}
+.tech-list{display:grid;gap:34px}
+.tech-item h3{font-size:clamp(26px,2.6vw,34px);margin-bottom:12px;color:var(--gold-2)}
+.tech-item p{color:var(--muted-d);font-size:16.5px;line-height:1.6;max-width:56ch}
+.tech-item p+p{margin-top:10px}
+.tech-item .tech-note{color:var(--ivory-2);font-size:14.5px;padding-left:14px;border-left:2px solid var(--gold-deep)}
+.tech-item .btn{margin-top:26px}
+@media (max-width:1060px){.tech-head,.tech-row,.tech-row.flip{grid-template-columns:1fr;gap:24px}.tech-row.flip .tech-media{order:0}.tech-media{max-width:520px;width:100%;justify-self:center}}
+
 /* Responsive */
 @media (max-width:1060px){
   .nav-links{display:none}
@@ -366,8 +384,8 @@ footer{background:#0c0a08;color:var(--muted-d);padding:60px 0 120px;font-size:14
   .chip-1{top:10%;left:-6px}.chip-2{right:-6px;bottom:20%}
   .compare{grid-template-columns:1fr}
   .cmp-good::before{border-radius:0 0 var(--r) var(--r)}
-  .tabs{width:100%;display:grid;grid-template-columns:repeat(3,1fr)}
-  .tab{padding:0 8px}
+  .tabs{width:100%;display:grid;grid-template-columns:repeat(4,1fr)}
+  .tab{padding:0 4px;font-size:13px}
   .ticks{grid-template-columns:1fr}
   .facts{flex-direction:column}.facts div{border-right:0;border-bottom:1px solid rgba(239,231,218,.12)}.facts div:last-child{border-bottom:0}
   .steps{grid-template-columns:1fr}
@@ -523,6 +541,7 @@ footer{background:#0c0a08;color:var(--muted-d);padding:60px 0 120px;font-size:14
         <button class="tab" role="tab" id="t-cap" aria-controls="p-cap" aria-selected="true">Capilar</button>
         <button class="tab" role="tab" id="t-cej" aria-controls="p-cej" aria-selected="false" tabindex="-1">Cejas</button>
         <button class="tab" role="tab" id="t-bar" aria-controls="p-bar" aria-selected="false" tabindex="-1">Barba</button>
+        <button class="tab" role="tab" id="t-muj" aria-controls="p-muj" aria-selected="false" tabindex="-1">Mujeres</button>
       </div>
     </div>
 
@@ -599,6 +618,69 @@ footer{background:#0c0a08;color:var(--muted-d);padding:60px 0 120px;font-size:14
           <li><svg><use href="#i-check"/></svg>Acompañamiento de la doctora</li>
         </ul>
         <a class="btn btn-gold" data-wa="Hola Dra. Jasmin, quiero una valoración para implante de barba." href="https://wa.me/573165341047" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Valorar mi barba</a>
+      </div>
+    </div>
+
+    <div class="panel" id="p-muj" role="tabpanel" aria-labelledby="t-muj" hidden>
+      <div class="panel-media">
+        <video src="assets/loop-mujeres.mp4" poster="assets/loop-mujeres-poster.jpg" autoplay muted loop playsinline preload="none" aria-label="La doctora implanta folículos en la línea frontal de una paciente"></video>
+        <span class="tag">Paciente real · línea frontal</span>
+      </div>
+      <div>
+        <span class="eyebrow">Implante capilar en mujeres</span>
+        <h3>Recuperar densidad, sin que se note que hubo cirugía.</h3>
+        <p class="lead">Para frentes amplias, entradas, raya que se ve cada vez más ancha o zonas con poca densidad. En la mujer la caída casi siempre tiene una causa que hay que tratar primero, por eso todo empieza con un diagnóstico médico.</p>
+        <div class="facts">
+          <div><b>Diagnóstico</b><span>antes de operar</span></div>
+          <div><b>No Shave</b><span>sin raparte</span></div>
+          <div><b>Local</b><span>anestesia</span></div>
+        </div>
+        <ul class="ticks">
+          <li><svg><use href="#i-check"/></svg>Se busca la causa de la caída</li>
+          <li><svg><use href="#i-check"/></svg>Línea frontal suave y femenina</li>
+          <li><svg><use href="#i-check"/></svg>Opción de no rapar el cabello</li>
+          <li><svg><use href="#i-check"/></svg>Plan médico complementario</li>
+        </ul>
+        <a class="btn btn-gold" data-wa="Hola Dra. Jasmin, quiero una valoración para implante capilar (mujer)." href="https://wa.me/573165341047" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Valorar mi caso</a>
+      </div>
+    </div>
+
+    <div class="tech" id="tecnicas">
+      <div class="tech-head rv">
+        <h2>Técnicas para no tener que raparte.</h2>
+        <p class="lead">Según tu caso, la doctora puede trabajar sin cortar el cabello o sin raparte la cabeza. Cuál aplica se define en la valoración.</p>
+      </div>
+
+      <div class="tech-row rv">
+        <div class="tech-media">
+          <video src="assets/loop-noshave.mp4" poster="assets/loop-noshave-poster.jpg" autoplay muted loop playsinline preload="none" aria-label="Implante de folículos entre el cabello largo del paciente, sin raparlo"></video>
+        </div>
+        <div class="tech-list">
+          <article class="tech-item">
+            <h3>Capilar Long Hair</h3>
+            <p>Los folículos se extraen y se implantan conservando el largo del cabello, sin cortarlo. Desde el primer día ves cómo queda el diseño y el cambio es mucho más discreto.</p>
+            <p class="tech-note">Es normal que ese cabello se caiga en las semanas siguientes: el folículo queda y el pelo vuelve a crecer desde el tercer o cuarto mes.</p>
+          </article>
+          <article class="tech-item">
+            <h3>Capilar No Shave</h3>
+            <p>No se rapa la cabeza. Solo se recortan pequeñas zonas de la zona donante, que quedan escondidas bajo tu propio cabello, y los folículos se implantan entre el pelo que ya tienes.</p>
+            <p class="tech-note">Ideal si no quieres que se note el procedimiento en tu trabajo o tu vida social. Por eso es una de las opciones más usadas en mujeres.</p>
+          </article>
+        </div>
+      </div>
+
+      <div class="tech-row flip rv">
+        <div class="tech-media">
+          <video src="assets/loop-cejas-longhair.mp4" poster="assets/loop-cejas-longhair-poster.jpg" autoplay muted loop playsinline preload="none" aria-label="Cejas implantadas con técnica Long Hair, con el vello largo desde el primer día"></video>
+        </div>
+        <div class="tech-list">
+          <article class="tech-item">
+            <h3>Cejas Long Hair</h3>
+            <p>Cada folículo se implanta con su vello largo, así ves la forma final de la ceja el mismo día del procedimiento, ya peinada en la dirección correcta.</p>
+            <p>Y no hay que raparte: los folículos se toman de forma discreta de la zona donante, sin cortar el resto de tu cabello.</p>
+            <a class="btn btn-gold" data-wa="Hola Dra. Jasmin, quiero saber si soy candidata(o) para cejas Long Hair." href="https://wa.me/573165341047" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Preguntar por cejas Long Hair</a>
+          </article>
+        </div>
       </div>
     </div>
   </div>
@@ -785,6 +867,7 @@ footer{background:#0c0a08;color:var(--muted-d);padding:60px 0 120px;font-size:14
     </div>
     <div class="faq-list rv">
       <div class="faq-item"><button class="faq-q" aria-expanded="false">¿El implante capilar es permanente?<span class="pm" aria-hidden="true"></span></button><div class="faq-a"><div><p>Sí. Se trasplantan folículos de la zona donante, que son genéticamente resistentes a la caída y conservan esa resistencia. Para mantener la salud del cabello que ya tienes, se recomienda complementar con plasma o mesoterapia.</p></div></div></div>
+      <div class="faq-item"><button class="faq-q" aria-expanded="false">¿Me tienen que rapar la cabeza?<span class="pm" aria-hidden="true"></span></button><div class="faq-a"><div><p>No necesariamente. Con las técnicas No Shave y Long Hair se trabaja sin rapar toda la cabeza o sin cortar el cabello, tanto en implante capilar como en cejas. En la valoración la doctora te dice cuál aplica para tu caso.</p></div></div></div>
       <div class="faq-item"><button class="faq-q" aria-expanded="false">¿Duele?<span class="pm" aria-hidden="true"></span></button><div class="faq-a"><div><p>Se realiza con anestesia local, así que durante el procedimiento no deberías sentir dolor. Después puede haber molestias leves que mejoran en pocos días.</p></div></div></div>
       <div class="faq-item"><button class="faq-q" aria-expanded="false">¿Cuánto dura el procedimiento?<span class="pm" aria-hidden="true"></span></button><div class="faq-a"><div><p>Entre 4 y 8 horas, según la cantidad de unidades foliculares que necesites. Como referencia, una coronilla puede requerir entre 1.000 y 2.000.</p></div></div></div>
       <div class="faq-item"><button class="faq-q" aria-expanded="false">¿Cuándo veré resultados?<span class="pm" aria-hidden="true"></span></button><div class="faq-a"><div><p>El cabello nuevo empieza a salir entre los 3 y 4 meses. Desde los 6 meses el crecimiento es progresivo y definitivo.</p></div></div></div>
@@ -821,6 +904,7 @@ footer{background:#0c0a08;color:var(--muted-d);padding:60px 0 120px;font-size:14
         <select id="f-zone" name="zone" required>
           <option value="">Elige una opción</option>
           <option>Implante capilar</option>
+          <option>Implante capilar (mujer)</option>
           <option>Implante de cejas</option>
           <option>Implante de barba</option>
           <option>Aún no sé, quiero un diagnóstico</option>
