@@ -411,6 +411,15 @@ footer{background:#0c0a08;color:var(--muted-d);padding:60px 0 120px;font-size:14
 @media (hover:none){.step:hover{transform:none;box-shadow:none}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 </style>
+<!-- Etiqueta de Google Ads (medición de clics en WhatsApp) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-18445236831"></script>
+<script>
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+gtag('js',new Date());gtag('config','AW-18445236831');
+// Cuenta un contacto cada vez que alguien abre WhatsApp desde la web
+window.waConversion=function(){gtag('event','conversion',{'send_to':'AW-18445236831/U7YWCM2phssdEN_0r9tE'})};
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href*="wa.me"]');if(a)window.waConversion()},true);
+</script>
 </head>
 <body class="no-js">
 <script>document.body.classList.remove('no-js');if(matchMedia('(prefers-reduced-motion: reduce)').matches)document.body.classList.add('reduced')</script>
@@ -992,7 +1001,7 @@ document.addEventListener('DOMContentLoaded',function(){
     [['f-name',function(v){return v.trim().length>1}],['f-phone',function(v){return v.replace(/\D/g,'').length>=7}],['f-zone',function(v){return !!v}]].forEach(function(r){var el=document.getElementById(r[0]),good=r[1](el.value);el.parentElement.classList.toggle('err',!good);if(!good&&ok){el.focus();ok=false}});
     if(!ok)return;
     var t='Hola Dra. Jasmin, soy '+f.name.value.trim()+'. Me interesa: '+f.zone.value+'. Mi celular: '+f.phone.value.trim()+'.'+(f.msg.value.trim()?' '+f.msg.value.trim():'');
-    var url='https://wa.me/'+WA+'?text='+encodeURIComponent(t),w=null;try{w=window.open(url,'_blank','noopener')}catch(_){}
+    var url='https://wa.me/'+WA+'?text='+encodeURIComponent(t),w=null;if(window.waConversion)window.waConversion();try{w=window.open(url,'_blank','noopener')}catch(_){}
     var go=document.getElementById('f-go');go.href=url;go.hidden=false;if(!w)go.focus()});
   f.querySelectorAll('input,select').forEach(function(el){el.addEventListener('input',function(){el.parentElement.classList.remove('err')})});
 
